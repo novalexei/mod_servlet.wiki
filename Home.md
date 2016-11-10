@@ -1,3 +1,7 @@
-Welcome to the mod_servlet wiki!
+Welcome to the __mod_servlet__ wiki!
 
-[another page](Build)
+[Deployment descriptor (_web.xml_) reference.](web.xml-reference)
+
+[__mod_servlet__ API reference](https://novalexei.github.io/mod_servlet/html/index.html)
+
+[Build Instructions](Build-Instructions)
