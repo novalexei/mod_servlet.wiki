@@ -14,6 +14,6 @@ More on defining servlet factory methods are in [http_servlet reference](https:/
 
 See Also:
 
-- \<[filter-factory](filter-factory-ref)\> the equivalent tag for defining filters
+- \<[filter-factory](filter-factory-tag-reference)\> the equivalent tag for defining filters
 
 [To _web.xml_ reference page](web.xml-reference)
