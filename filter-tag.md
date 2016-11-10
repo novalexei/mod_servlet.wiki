@@ -1,3 +1,5 @@
+#####\<filter\>
+
 This is a container tag used to specify a filter and it's parameters.
 
 A filter is run before servlets get called, so it's possible to "chain" 1 or more filters before the final servlet is hit.
