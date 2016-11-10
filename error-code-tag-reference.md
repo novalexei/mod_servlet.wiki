@@ -7,7 +7,7 @@ Example:
 ```xml
 <error-page> 
     <error-code>404</error-code> 
-    <location>/error404.jsp</location> 
+    <location>/error404.html</location> 
 </error-page>
 ```
 
