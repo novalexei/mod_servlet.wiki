@@ -10,29 +10,29 @@ The location of the file is always the same: `application-root/WEB-INF/web.xml`
 
 At minimum, the file needs to contain an XML descriptor and an opening and closing \<[web-app](#url-pattern)\> tag.
 
-- \<[web-app](web-app-ref)\>
-  - \<[servlet](servlet-ref)\>
-    - \<[servlet-name](servlet-name-ref)\>
-    - \<[servlet-factory](servlet-factory-ref)\>
-    - \<[init-param](init-param-ref)\>
-      - \<[param-name](param-name-ref)\>
-      - \<[param-value](param-value-ref)\>
-    - \<[load-on-startup](load-on-startup-ref)\>
-  - \<[filter](filter-ref)\>
-    - \<[filter-name](filter-name-ref)\>
-    - \<[filter-factory](filter-factory-ref)\>
-    - \<[init-param](init-param-ref)\>
-      - \<[param-name](param-name-ref)\>
-      - \<[param-value](param-value-ref)\>
-  - \<[servlet-mapping](servlet-mapping-ref)\>
-    - \<[servlet-name](servlet-name-ref)\>
-    - \<[url-pattern](url-pattern-ref)\>
-  - \<[filter-mapping](filter-mapping-ref)\>
-    - \<[filter-name](filter-name-ref)\>
-    - \<[url-pattern](url-pattern-ref)\>
-    - \<[servlet-name](servlet-name-ref)\>
-  - \<[session-config](session-config-ref)\>
-    - \<[session-timeout](session-timeout-ref)\>
-  - \<[error-page](error-page-ref)\>
-    - \<[error-code](error-code-ref)\>
-    - \<[location](location-ref)\>
+- \<[web-app](web-app-reference)\>
+  - \<[servlet](servlet-reference)\>
+    - \<[servlet-name](servlet-name-reference)\>
+    - \<[servlet-factory](servlet-factory-reference)\>
+    - \<[init-param](init-param-reference)\>
+      - \<[param-name](param-name-reference)\>
+      - \<[param-value](param-value-reference)\>
+    - \<[load-on-startup](load-on-startup-reference)\>
+  - \<[filter](filter-reference)\>
+    - \<[filter-name](filter-name-reference)\>
+    - \<[filter-factory](filter-factory-reference)\>
+    - \<[init-param](init-param-reference)\>
+      - \<[param-name](param-name-reference)\>
+      - \<[param-value](param-value-reference)\>
+  - \<[servlet-mapping](servlet-mapping-reference)\>
+    - \<[servlet-name](servlet-name-reference)\>
+    - \<[url-pattern](url-pattern-reference)\>
+  - \<[filter-mapping](filter-mapping-reference)\>
+    - \<[filter-name](filter-name-reference)\>
+    - \<[url-pattern](url-pattern-reference)\>
+    - \<[servlet-name](servlet-name-reference)\>
+  - \<[session-config](session-config-reference)\>
+    - \<[session-timeout](session-timeout-reference)\>
+  - \<[error-page](error-page-reference)\>
+    - \<[error-code](error-code-reference)\>
+    - \<[location](location-reference)\>
