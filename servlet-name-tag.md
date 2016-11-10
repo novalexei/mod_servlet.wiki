@@ -1,3 +1,5 @@
+#####\<servlet-name\>
+
 This tag specifies the servlet name.
 
 The name is symbolic only, and does not have to match the name of the servlet class.
