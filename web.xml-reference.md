@@ -45,7 +45,7 @@ At minimum, the file needs to contain an XML descriptor and an opening and closi
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <web-app>
-    <!-- ==================================================================== -->
+    <!-- =============================================================== -->
     <!-- servlets -->
     <servlet>
         <servlet-name>TestServlet</servlet-name>
@@ -60,19 +60,20 @@ At minimum, the file needs to contain an XML descriptor and an opening and closi
             <param-value>test.value.2</param-value>
         </init-param>
     </servlet>
-    <!-- mapping for TestServlet will map it to all URL's starting from '/tst/' -->
+    <!-- TestServlet will map it to all URL's starting from '/tst/' -->
     <servlet-mapping>
         <servlet-name>TestServlet</servlet-name>
         <url-pattern>/tst/*</url-pattern>
     </servlet-mapping>
     <!-- Configure initialization servlet -->
     <servlet>
-        <!-- This servlet doesn't have corresponding 'servlet-mapping' tag, it just initializes the application -->
+        <!-- This servlet doesn't have corresponding 'servlet-mapping' -->
+        <!-- It just initializes the application -->
         <servlet-name>InitServlet</servlet-name>
         <servlet-factory>libtest_servlet.so:initServlet</servlet-factory>
         <load-on-startup>5</load-on-startup>
     </servlet>
-    <!-- ==================================================================== -->
+    <!-- =============================================================== -->
     <!-- filters -->
     <filter>
         <filter-name>TestURLFilter</filter-name>
@@ -92,24 +93,25 @@ At minimum, the file needs to contain an XML descriptor and an opening and closi
         <filter-name>TestNameFilter</filter-name>
         <filter-factory>libtest_servlet.so:testNameFilter</filter-factory>
     </filter>
-    <!-- This filter has servlet name mapping and will be invoked when TestServlet is called -->
+    <!-- This filter has servlet name mapping -->
+    <!-- It will be invoked when TestServlet is called -->
     <filter-mapping>
         <filter-name>TestNameFilter</filter-name>
         <servlet-name>TestServlet</servlet-name>
     </filter-mapping>
-    <!-- ==================================================================== -->
+    <!-- =============================================================== -->
     <!-- Custom error pages -->
     <error-page>
         <error-code>404</error-code>
         <location>/not_found.html</location>
     </error-page>
-    <!-- ==================================================================== -->
+    <!-- =============================================================== -->
     <!-- Custom mime-type mappings -->
     <mime-mapping>
         <extension>xls</extension>
         <mime-type>application/vnd.ms-excel</mime-type>
     </mime-mapping>
-    <!-- ==================================================================== -->
+    <!-- =============================================================== -->
     <!-- Session timeout -->
     <session-config>
         <session-timeout>120</session-timeout>
