@@ -1,3 +1,5 @@
+#####\<web-app\>
+
 This is the top-level container tag for a _web.xml_ file.
 
 All _web.xml_ files must contain exactly one of these tags.
