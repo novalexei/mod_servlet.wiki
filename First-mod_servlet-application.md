@@ -17,6 +17,7 @@ class tutorial_1_servlet : public http_servlet
 public:
     void do_get(http_request& req, http_response& resp) override
     {
+        resp.set_content_type("text/html")
         std::ostream &out = resp.get_output_stream();
         out << "<!DOCTYPE html>\n"
                 "<html>\n"
@@ -55,9 +56,10 @@ In the class we can override several methods from the base class. But we will st
     void do_get(http_request& req, http_response& resp) override
 ```
 
-In this method we get response output:
+In this method we set the response content type and get response output:
 
 ```cpp
+        resp.set_content_type("text/html")
         std::ostream &out = resp.get_output_stream();
 ```
 
