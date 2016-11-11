@@ -45,7 +45,7 @@ Usually after above configuration you can start _Apache2_ httpd server and use _
 httpd: Syntax error on line 154 of /opt/favordata/apache-httpd/2.4/conf/httpd.conf: Cannot load modules/mod_servlet.so into server: /usr/lib64/libstdc++.so.6: version `GLIBCXX_3.4.22' not found (required by /opt/favordata/apache-httpd/2.4/modules/mod_servlet.so)
 ```
 
-If you didn't see it, stop reading and go celebrate. Otherwise read on. This error means that _Apache2_ server doesn't see all the shared libraries used by __mod_servlet__ and usually it happens when you compiled the module with custom C++ compiler (see ["mod_servlet build instructions"](mod_servlet-build-instructions)). For example, if you compiled it with flag `-DCMAKE_CXX_COMPILER=/home/me/gcc/6.1.0/bin/g++`, than _Apache2_ httpd will want to have an access to the libraries of this compiler. There are two ways to fix it:
+If you didn't see it, stop reading and go celebrate. Otherwise read on. This error means that _Apache2_ server doesn't see all the shared libraries used by __mod_servlet__ and usually it happens when you compiled the module with custom C++ compiler (see ["mod_servlet build instructions"](Build-Instructions)). For example, if you compiled it with flag `-DCMAKE_CXX_COMPILER=/home/me/gcc/6.1.0/bin/g++`, than _Apache2_ httpd will want to have an access to the libraries of this compiler. There are two ways to fix it:
 
 1. Set `LD_LIBRARY_PATH` (or whatever voodoo you do on Windows):
 
