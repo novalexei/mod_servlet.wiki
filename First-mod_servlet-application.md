@@ -22,7 +22,7 @@ public:
         out << "<!DOCTYPE html>\n"
                 "<html>\n"
                 "<head>\n"
-                "<title>Test servlet</title>\n"
+                "<title>Hello servlet</title>\n"
                 "</head>\n"
                 "<body>\n"
                 "<p>Hello, mod_servlet!</p>\n"
