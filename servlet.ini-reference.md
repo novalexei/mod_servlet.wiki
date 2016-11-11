@@ -1,0 +1,13 @@
+###_servlet.ini_
+
+As it was pointed out in [_Apache2_ server configuration](Apache2-server-configuration) file _servlet.ini_ contains the properties to configure __mod_servlet__. By default this file is located in webapps directory and called _servlet.ini_. Non default location can be specified in __ServletConfigurationFile__ directive (see [ditails](Apache2-server-configuration)). All the properties in this file have default values, and if the file is not found they will be used.
+
+* __translate.filepath__ (default _true_) - instructs to translate request URL to the filesystem path from webapp root directory. With this property set to _false_ the request URL will be translated to the filesystem path from document root. This will affect the value returned by method `get_path_translated` of [http_request](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html), and also how static files are served. For example if the _Apache2_ server root is set to `/home/me/apache/2.4/dt-root` and __mod_servlet__ webapp root to `/home/me/apache/2.4/webapps` and the request URL path is `/test/some.html`. With __translate.filepath__ set to _true_ the translated path will be `/home/me/apache/2.4/webapps/test/some.html`, and with __translate.filepath__ set to _false_ the translated path will be `/home/me/apache/2.4/dt-root/test/some.html`
+
+* __input.stream.limit__ (default 2 _Mb_) - sets maximum limit for input stream size which can be read from [http_request](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html). If this value is _"0"_ no limit for input stream will be set.
+
+* __logging.properties__ - name for the logging properties file. For _logging.properties_ format see documentation for [servlet::logging::log_registry](https://novalexei.github.io/mod_servlet/html/classservlet_1_1logging_1_1log__registry.html). If this file is not specified __mod_servlet__ will search for it in webapp root directory, and if not found there will use default values.
+
+* __share.sessions__ (default _false_) - instructs __mod_servlet__ to share the [http_session](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__session.html) instances between web applications.
+
+* __session.timeout__ (default is _30_) - number of minutes to keep inactive [http_sessions](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__session.html). This property has effect only if __share.sessions__ is _true_ in which case all [session-timeout](session-timeout-tag-reference) configurations for web applications will be overridden by this property's value. If this value is _"0"_ no timeout will be set and sessions will be kept indefinitely.
