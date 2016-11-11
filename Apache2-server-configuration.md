@@ -22,7 +22,12 @@ The _Apache2 httpd_ configuration file usually located in _conf_ directory of yo
 
    In this example I configured all requests (starting from root "/") will go to __mod_servlet__, but you can limit it to your liking.
 
-3. Limit number of Apache processes to 1.
+3. mod_servlet specific configuration. There are two configuration directives which can be used in _httpd.conf_ file:
+
+   * __WebAppRoot__ - location of root directory where web applications will be deployed. It can be either absolute or relative, in which case it will be resolved against _Apache2_ server root.
+   * __ServletConfigurationFile__ (optional) - location of configuration file for __mod_servlet__. It can be wither absolute or relative, in which case it will be resolved against _Apache2_ server root. If this directive is not found the default location `${WebAppRoot}/servlet.ini`. [Full reference for _servlet.ini_ file](servlet.ini-reference).
+
+4. Limit number of Apache processes to 1.
 
    This is optional but highly recommended step. Use threads instead of processes. This problem with processes is that you'll need to make an effort to synchronize you web application data between processes. It is seldom trivial. Currently __mod_servlet__ doesn't share [http_session](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__session.html) instances between different processes.
 
@@ -41,7 +46,7 @@ The _Apache2 httpd_ configuration file usually located in _conf_ directory of yo
    </IfModule>
    ```
 
-4. SSL configuration.
+5. SSL configuration.
 
    This is only relevant if you're using SSL (which you really should). _Apache2 mod_ssl_ should be configured to produce environment variables in order for [SSL_information](https://novalexei.github.io/mod_servlet/html/classservlet_1_1SSL__information.html) to be available in the application.
 
@@ -50,11 +55,6 @@ The _Apache2 httpd_ configuration file usually located in _conf_ directory of yo
    ```
 
    Full __mod_ssl__ documentation you can find [here](http://httpd.apache.org/docs/current/mod/mod_ssl.html)
-
-5. mod_servlet specific configuration. There are two configuration directives which can be used in _httpd.conf_ file:
-
-   * __WebAppRoot__ - location of root directory where web applications will be deployed. It can be either absolute or relative, in which case it will be resolved against _Apache2_ server root.
-   * __ServletConfigurationFile__ (optional) - location of configuration file for __mod_servlet__. It can be wither absolute or relative, in which case it will be resolved against _Apache2_ server root. If this directive is not found the default location `${WebAppRoot}/servlet.ini`. [Full reference for _servlet.ini_ file](servlet.ini-reference).
 
 ####Environment.
 
