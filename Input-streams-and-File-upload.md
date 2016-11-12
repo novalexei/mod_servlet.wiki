@@ -60,7 +60,8 @@ public:
             }
             if (file_name.empty()) file_name = *submitted_file;
         }
-        // We parsed multipart input but didn't find html file. Complain to the client.
+        // We parsed multipart input but didn't find html file.
+        // Complain to the client.
         out << "<!DOCTYPE html>\n<html>\n<head>\n"
                "<title>No html file</title>\n</head>\n"
                "<body>\n"
