@@ -142,3 +142,5 @@ We are ready to start the server. Go push the button:
 From your browser go to URL `http://localhost/tutorial/` (unless you have non default port in _httpd.conf_ specified, than use that port number in the URL) and witness the magic.
 
 It might seam underwhelming for spoiled kids of 21 century, but what we've done here is a C++ program of under 30 lines generating web content on the server side!
+
+[To The Programming Guide](mod_servlet-programming-guide)
