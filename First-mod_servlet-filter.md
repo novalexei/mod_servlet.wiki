@@ -83,7 +83,7 @@ public:
 FILTER_EXPORT(inteceptFilter, intercept_filter)
 ```
 
-And this is it. Check the comments in the code and notice `FILTER_EXPORT` directive. It has similar meaning to `SERVLET_EXPORT` and more information you can find in [http_filter](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__filter.html) documentation.
+And this is it. Note one important thing here - the filter invokes `chain.do_filter(req, resp_wrap)`. This is absolutely necessary in order for the rest of the filter chain and the servlet itself get there chance to process the request. If we don't call this method, this is where the request processing stop. Also notice `FILTER_EXPORT` directive. It has similar meaning to `SERVLET_EXPORT` and more information you can find in [http_filter](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__filter.html) documentation.
 
 Compilation and deployment for filter is essentially the same as for [servlet](First-mod_servlet-application). But the configuration has some differences. Add to our [web.xml](web.xml-reference) the following section:
 
