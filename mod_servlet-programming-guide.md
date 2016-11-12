@@ -5,3 +5,4 @@ OK, now after we have [built](Build-Instructions) and [configured Apache server]
 - [First mod_servlet application](First-mod_servlet-application)
 - [Dynamic content](Dynamic-content)
 - [Using Session](Using-Session)
+- [Serving static content](Serving-static-content)
