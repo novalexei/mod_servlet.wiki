@@ -6,3 +6,4 @@ OK, now after we have [built mod_servlet](Build-Instructions) and [configured Ap
 - [Dynamic content](Dynamic-content)
 - [Using Session](Using-Session)
 - [Serving static content](Serving-static-content)
+- [Input streams and File upload](Input-streams-and-File-upload)
