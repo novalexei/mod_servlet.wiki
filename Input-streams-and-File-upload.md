@@ -50,7 +50,7 @@ public:
         {
             auto submitted_file = input.get_submitted_filename();
             if (!submitted_file) continue;
-            std::string::size_type found = submitted_file->rfind(".html");
+            auto found = submitted_file->rfind(".html");
             // Check if the file received is html
             if (found != std::string::npos && found + 5 == submitted_file->length())
             {
