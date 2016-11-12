@@ -97,6 +97,8 @@ Simple enough, isn't it? The important calls here are:
 
 For more information see [the API reference](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html).
 
-Now deploy and configure servlet, load the _upload.html_ form in the browser, select file and press "Upload File" button.
+Now deploy and configure servlet, load the _upload.html_ form in the browser, select file and press "Upload File" button. Be amazed!
+
+And now we are ready to learn about [Redirects, forwards and includes](Redirect-forward-include)
 
 [To The Programming Guide](mod_servlet-programming-guide)
