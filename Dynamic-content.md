@@ -38,9 +38,9 @@ What makes difference here is the line:
         auto name = req.get_parameter("t2-name");
 ```
 
-This line requests request parameter with a given name. The name is the name of our field in the form which we generated right there in the very same servlet.
+This line requests request parameter with a given name. "t2-name" is the name of the field in the form which we generated right there in the very same servlet. This form will be returned to the client browser and submit the field to the same servlet once "Say!" button is pressed.
 
-I think you can figure out how to build, deploy, configure and run it from the information we already covered in [previous section](First-mod_servlet-application).
+I believe you should still remember how to build, deploy, configure and run it from the information we already covered in [previous section](First-mod_servlet-application).
 
 Now servlet talks to us and reacts to our input. But we still transfer all the information via _GET_ request, which means the information encoded right into URL. What about streaming field in _POST_ request?
 
@@ -69,6 +69,6 @@ Also we could rename out method from `go_get` to `do_post`, but we still want to
 
 And that's it! Now your servlet can hadle _POST_ requests. [http_request](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html) is smart enough to figure out if this is a _POST_ request and retrieve the parameters from the input stream instead of URL.
 
-In the [next section]() we will find out what is [http_session](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__session.html)
+In the [next section](Using-Session) we will find out what we can do with [http_session](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__session.html)
 
 [To The Programming Guide](mod_servlet-programming-guide)
