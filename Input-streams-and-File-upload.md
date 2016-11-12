@@ -2,7 +2,7 @@
 
 In [Dynamic content](Dynamic-content) section I already mentioned that _POST_ requests can send data to server directly. A servlet can have the access to this data via [http_request::get_input_stream](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html) method.
 
-There is also special format of the input stream: __multipart/form-data__. This way the client can transport to a server multiple binary parts of data. This is a good way to upload files to server. __mod_servlet__ has [API to handle mutipart input](https://novalexei.github.io/mod_servlet/html/classservlet_1_1multipart__input.html).
+There is also special format of the input stream: [__multipart/form-data__](https://tools.ietf.org/html/rfc2388). This way the client can transport to a server multiple binary parts of data. This is a good way to upload files to server. __mod_servlet__ has [API to handle mutipart input](https://novalexei.github.io/mod_servlet/html/classservlet_1_1multipart__input.html).
 
 For the next servlet let's do something unconventional. Our next servlet will wait for multipart input and if any _html_ file is there, it will stream it right back at us, so that we will see in the browser window the file which we uploaded. Yes, I know there are much easier method to see your _html_ file in the browser window, but this way is just more fun.
 
