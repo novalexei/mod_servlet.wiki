@@ -19,4 +19,6 @@ Let's add to out _web.xml_ file in _tutorial_ web application the following sect
 
 Servlet name _"default"_ refers to special servlet which takes control when there are no other servlets found. For real application you'll probably want to add also mappings for _"*.js"_, _"*.css"_, _"*.jpg"_, etc. but for now it'll suffice. Now copy some html file (for example _example.html_) to your _tutorial_ web application directory, restart the server and try to go to URL `http://localhost/tutorial/example.html` and you'll see it's contents in the browser window. You also can configure the __mod_servlet__ to serve files from Apache document root rather than web application directory. For more information see __translate.filepath__ property in [servlet.ini documentation](servlet.ini-reference)
 
+Now let's [take a closer look at request input and file uploading](Input-streams-and-File-upload).
+
 [To The Programming Guide](https://github.com/novalexei/mod_servlet/wiki/mod_servlet-programming-guide)
