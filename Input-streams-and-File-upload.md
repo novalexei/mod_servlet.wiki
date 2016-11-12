@@ -38,7 +38,8 @@ public:
         if (!req.is_multipart())
         {
            // It is not a multipart. Complain to the client.
-            out << "<!DOCTYPE html>\n<html>\n<head>\n<title>Not a multipart</title>\n</head>\n"
+            out << "<!DOCTYPE html>\n<html>\n<head>\n"
+                   "<title>Not a multipart</title>\n</head>\n"
                    "<body>\n<p>No multipart stream</p>\n</body>\n</html>\n";
             return;
         }
@@ -60,7 +61,8 @@ public:
             if (file_name.empty()) file_name = *submitted_file;
         }
         // We parsed multipart input but didn't find html file. Complain to the client.
-        out << "<!DOCTYPE html>\n<html>\n<head>\n<title>No html file</title>\n</head>\n"
+        out << "<!DOCTYPE html>\n<html>\n<head>\n"
+               "<title>No html file</title>\n</head>\n"
                "<body>\n"
                "<p>Expected html file, but received " << file_name << "</p>\n"
                "</body>\n"
