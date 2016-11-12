@@ -31,7 +31,7 @@ public:
     }
 };
 
-SERVLET_EXPORT(tutorial1Servlet, tutorial_1)
+SERVLET_EXPORT(tutorial1Servlet, tutorial_1_servlet)
 ```
 
 That's it. Now let's go through the code and figure out what is going on there.
