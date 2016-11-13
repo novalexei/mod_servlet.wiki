@@ -126,4 +126,6 @@ Deploy the filter, configure in _web.xml_ deployment descriptor `check_principal
 
 Restart the server and check how authentication filter works.
 
+If this one didn't scare you, than what about [Single Sign-On](Single-Sign-On)?
+
 [To The Programming Guide](mod_servlet-programming-guide)
