@@ -12,3 +12,4 @@ OK, now after we have [built mod_servlet](Build-Instructions) and [configured Ap
 - [First mod_servlet filter](First-mod_servlet-filter)
 - [Authentication](Authentication guide)
 - [Custom Authentication Filter](Custom-Authentication-Filter)
+- [Single Sign On](Single-Sign-On)
