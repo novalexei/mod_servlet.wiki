@@ -16,7 +16,8 @@ Doesn't seam very simple, but we are done with simple stuff.
 class auth_filter : public servlet::http_filter
 {
 public:
-    void do_filter(http_request& req, http_response& resp, filter_chain& chain) override;
+    void do_filter(http_request& req,
+                   http_response& resp, filter_chain& chain) override;
 private:
     void generate_login_form(std::ostream& out);
     bool validate_login(const optional_ref<const std::string> user,
@@ -25,7 +26,9 @@ private:
 
 FILTER_EXPORT(authFilter, auth_filter)
 
-void auth_filter::do_filter(http_request& req, http_response& resp, filter_chain& chain)
+void auth_filter::do_filter(http_request& req,
+                            http_response& resp,
+                            filter_chain& chain)
 {
     // Check first if this is the login form.
     if (req.get_path_info() == "/login.form")
