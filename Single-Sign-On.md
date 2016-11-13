@@ -37,4 +37,6 @@ Actually it is very similar to what you had in [previous section](Custom-Authent
 
 This `(login)` part. It instructs the container instead of trying to locate that library in the same web application, to search it in different one (`login` in this case). And this is it. Now every web application for which we configured _authFilter_ this way will find it in `login` web application directory and with sessions shared between applications everything will work. Try it.
 
+Isn't it time to have some [fun with JSON](Exchanging-JSON-with-client)?
+
 [To The Programming Guide](mod_servlet-programming-guide)
