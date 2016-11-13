@@ -8,3 +8,7 @@ OK, now after we have [built mod_servlet](Build-Instructions) and [configured Ap
 - [Serving static content](Serving-static-content)
 - [Input streams and File upload](Input-streams-and-File-upload)
 - [Redirect, forward, include](Redirect-forward-include)
+- [HTTP status codes and error handling](HTTP-status-codes)
+- [First mod_servlet filter](First-mod_servlet-filter)
+- [Authentication](Authentication guide)
+- [Custom Authentication Filter](Custom-Authentication-Filter)
