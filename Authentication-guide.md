@@ -42,7 +42,7 @@ public:
         out << "<!DOCTYPE html>\n"
                "<html>\n"
                "<head>\n"
-               "<title>Simple servlet</title>\n"
+               "<title>Principal</title>\n"
                "</head>\n"
                "<body>\n"
                "<p>Request path is: " << req.get_path_info() << "</p>";
