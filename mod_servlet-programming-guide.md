@@ -13,3 +13,4 @@ OK, now after we have [built mod_servlet](Build-Instructions) and [configured Ap
 - [Authentication](Authentication guide)
 - [Custom Authentication Filter](Custom-Authentication-Filter)
 - [Single Sign On](Single-Sign-On)
+- [Exchanging JSON with client](Exchanging-JSON-with-client)
