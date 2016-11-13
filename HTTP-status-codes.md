@@ -6,6 +6,23 @@ You can indicate which status code you want to return to the client by calling m
 
 As I already mentioned in [Redirect, Forward, Include](Redirect-forward-include) section, Apache server tries being smart and substitutes the raw error codes to its own error messages. Sometimes it is expected and sometimes not, but this is the way it is.
 
+If you want to provide your own error pages for specific error codes you can do it right in the _web.xml_ deployment descriptor with [error-code](error-code-tag-reference) tags. It gives the flexibility of having your per webapp error pages. Just specify them in _web.xml_.
+
+For example, if you have custom page _error404.html_ in your web application, add these lines to the _web.xml_:
+
+```xml
+    <error-page> 
+        <error-code>404</error-code> 
+        <location>/error404.html</location> 
+    </error-page>
+```
+
+And return _404_ from a servlet like this:
+
+```cpp
+resp.set_status(http_response::SC_NOT_FOUND);
+```
+
 You also can throw an exception in the servlet body. This exception will be caught by __mod_servlet__ container, reported and HTTP status code 500 (Internal Server Error) will be returned.
 
 And I believe we are ready to write some [Filters](First-mod_servlet-filter) now.
