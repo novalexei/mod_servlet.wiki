@@ -63,7 +63,7 @@ Note that I'm using here [linked_tree_map](https://novalexei.github.io/mod_servl
 Now the client side:
 
 ```html
-<!-- File from http://www.w3schools.com/angular/tryit.asp?filename=try_ng_todo_app -->
+<!-- Original file from http://www.w3schools.com/angular/tryit.asp?filename=try_ng_todo_app -->
 <!DOCTYPE html>
 <html>
 <script src="http://cdnjs.cloudflare.com/ajax/libs/angular.js/1.5.5/angular.min.js"></script>
