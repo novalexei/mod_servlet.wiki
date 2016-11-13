@@ -17,7 +17,7 @@ class tutorial_1_servlet : public http_servlet
 public:
     void do_get(http_request& req, http_response& resp) override
     {
-        resp.set_content_type("text/html")
+        resp.set_content_type("text/html");
         std::ostream &out = resp.get_output_stream();
         out << "<!DOCTYPE html>\n"
                 "<html>\n"
