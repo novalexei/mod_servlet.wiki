@@ -63,7 +63,7 @@ In this method we set the response content type and get response output:
         std::ostream &out = resp.get_output_stream();
 ```
 
-And stream there the data we want to send to the client. In this case it is basic html.
+And stream there the data we want to send to the client. In this case it is a basic html.
 
 In the end of the file there is another vital part of the program:
 
@@ -75,7 +75,7 @@ This directive will export `tutorial_1_servlet` so that it becomes visible by __
 
 ####Build
 
-Now we have program, we will need to compile it.
+We have the program, time to build it.
 
 ```
 g++ -I /home/me/mod_servlet/include tutorial_1.cpp -std=c++1z -O2 -fPIC -shared -o libtutorial_1.so '-Wl,-rpath=$ORIGIN'
@@ -84,11 +84,11 @@ g++ -I /home/me/mod_servlet/include tutorial_1.cpp -std=c++1z -O2 -fPIC -shared 
 Couple of things to pay attention here:
 
 - _"-I /home/me/mod_servlet/include"_ - include directory with __mod_servlet__ headers.
-- _'-Wl,-rpath=$ORIGIN'_ - this is optional, but highly recommended option for a linker. It defines run-time search path for the library. It is necessary if the application library has dependencies in the same deployment directory.
+- _'-Wl,-rpath=$ORIGIN'_ - this is optional, but highly recommended linker flag. It defines run-time search path for the library. It is necessary if the application library has dependencies in the same deployment directory.
 
 ####Deploy
 
-Now we have the library to deploy it. Go to _webapp_ directory (what it is [described in configuration reference](Apache2-server-configuration)) and create there new directory _tutorial_, in that directory create _WEB-INF_ and under that create _lib_. Just built _libtutorial_1.so_ copy to `tutorial/WEB-INF/lib`. After that the directory structure of the web application will look like this:
+Go to _webapp_ directory (what it is [described in configuration reference](Apache2-server-configuration)) and create there new directory _tutorial_, in that directory create _WEB-INF_ directory and under that create _lib_ directory. Copy _libtutorial_1.so_ you've just built to `tutorial/WEB-INF/lib`. After that the directory structure of the web application will look like this:
 
 ```shell
 tutorial
@@ -118,8 +118,8 @@ Now we need to configure this web application to let __mod_servlet__ know which 
 Things to note here:
 
 - [servlet-name](servlet-name-tag-reference) - it is arbitrary name we choose for this servlet;
-- [servlet-factory](servlet-factory-tag-reference) - we can see here that we instruct __mod_servlet__ to load our servlet from _libtutorial1.so_ library which we just built using factory method _tutorial1Servlet_ which we declared in _SERVLET_EXPORT_ of our program.
-- [url-pattern](url-pattern-tag-reference) - we set the URL which will be mapped to our application. `/` means that this is a default servlet which will be invoked on all URL's unless better match is fould.
+- [servlet-factory](servlet-factory-tag-reference) - we can see here that we instruct __mod_servlet__ to load our servlet from _libtutorial1.so_ library using factory method _tutorial1Servlet_ which we declared in _SERVLET_EXPORT_ of our program.
+- [url-pattern](url-pattern-tag-reference) - we set the URL which will be mapped to our application. `/` means that this is a default servlet which will be invoked on all URL's unless better match is found.
 
 Copy web.xml file to `tutorial/WEB-INF` directory in _webapps_. Now directory structure of our application should look like this:
 
