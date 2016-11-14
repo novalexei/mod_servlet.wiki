@@ -14,3 +14,4 @@ After we have [built mod_servlet](Build-Instructions) and [configured Apache ser
 - [Custom Authentication Filter](Custom-Authentication-Filter)
 - [Single Sign On](Single-Sign-On)
 - [Exchanging JSON with client](Exchanging-JSON-with-client)
+- [Logging in a web application](Logging-in-a-web-application)
