@@ -2,7 +2,7 @@
 
 If you're writing anything more complex than "Hello world", you probably need loggin system. There are plenty logging systems for C++ out there, but in __mod_servlet__ logging is a bit tricky. This is not only multithreaded but also  multi-application environment. And we want each application to have its own logging output and logging configuration. The __mod_servlet__ provides fully functional [Logging library](https://novalexei.github.io/mod_servlet/html/classservlet_1_1logging_1_1logger.html). It has the following features:
 
-- _std__ostream_ style logging streams;
+- _std::ostream_ style logging streams;
 - [programmatic or property file configuration](https://novalexei.github.io/mod_servlet/html/classservlet_1_1logging_1_1log__registry.html)
 - single-threaded, synchronous and asynchronous modes.
 - UTF-8, UTF-16 and UTF-32 string logging.
