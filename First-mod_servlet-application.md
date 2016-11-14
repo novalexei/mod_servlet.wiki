@@ -2,7 +2,7 @@
 
 ####Write
 
-Let's not go crazy and build first helloworld'ish type a thing.
+Our first application will be very simple, helloworld'ish type.
 
 Let's create file _tutorial_1.cpp_ and type this:
 
