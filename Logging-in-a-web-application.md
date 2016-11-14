@@ -41,6 +41,6 @@ if (lg->is_loggable(slog::LEVEL::DEBUG)
 }
 ```
 
-This log output will automatically go to the file `{web-app-name}.log`. You also can configure the logging in your application. If __mod_servlet__ finds `logging.properties` file under `WEB-INF` directory in your web application (right next to your _web.xml_) it will use it to configure logging for your particular web application. For file configuration see [log_registry](https://novalexei.github.io/mod_servlet/html/classservlet_1_1logging_1_1log__registry.html) (note that you don't need to load configuration file, __mod_servlet__ will do it automatically when web application is loaded if the file is present.
+This log output will automatically go to the file `{web-app-name}.log`. You also can configure the logging in your application. If __mod_servlet__ finds `logging.properties` file under `WEB-INF` directory in your web application (right next to your _web.xml_) it will use it to configure logging for your particular web application. For file configuration instructions see [log_registry](https://novalexei.github.io/mod_servlet/html/classservlet_1_1logging_1_1log__registry.html) (note that you don't need to load configuration file, __mod_servlet__ will do it automatically when web application is loaded if the file is present.
 
 [To The Programming Guide](mod_servlet-programming-guide)
