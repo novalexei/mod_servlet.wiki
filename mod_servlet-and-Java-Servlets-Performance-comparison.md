@@ -10,7 +10,7 @@ vs
 
 - [Apache Tomcat](http://tomcat.apache.org/) version 7.0.40
 
-###HTTP results
+####HTTP results
 
 Here are the results I got via plain http. In the table _rps_ stands for _"requests per second"_
 
@@ -22,7 +22,7 @@ Here are the results I got via plain http. In the table _rps_ stands for _"reque
 | 30 | 15794 | 19925 | 1.26  |
 | 50 | 15532 | 20077 | 1.29  |
 
-From 6% to 29% performance improvement. Not so bad for the application which doesn't do much. The measurements for the same servlets via SSL revealed much greater difference.
+From 6% to 29% performance improvement. Not so bad for the application which essentially doesn't do anything. The measurements for the same servlets via SSL revealed much greater performance difference.
 
 ####HTTPS results
 
