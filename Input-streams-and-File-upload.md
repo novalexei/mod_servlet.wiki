@@ -4,7 +4,7 @@ In [Dynamic content](Dynamic-content) section I already mentioned that _POST_ re
 
 There is also special format of the input stream: [__multipart/form-data__](https://tools.ietf.org/html/rfc2388). This way the client can transport to a server multiple binary parts of data. This is a good way to upload files to server. __mod_servlet__ has [API to handle mutipart input](https://novalexei.github.io/mod_servlet/html/classservlet_1_1multipart__input.html).
 
-For the next servlet let's do something unconventional. Our next servlet will wait for multipart input and if any _html_ file is there, it will stream it right back at us, so that we will see in the browser window the file which we uploaded. Yes, I know there are much easier method to see your _html_ file in the browser window, but this way is just more fun.
+For the next servlet let's do something unconventional. Our next servlet will wait for multipart input and if any _html_ file is there, it will stream it right back at us, so that we will see in the browser window the file which we uploaded. Yes, I know there are much easier way to see your _html_ file in the browser window, but this way is just more fun.
 
 First we will need upload form. This is a _html_ form which will allow to select and send a file. Create _upload.html_ file:
 
@@ -76,7 +76,7 @@ SERVLET_EXPORT(mpServlet, mp_stream_back_servlet)
 
 Simple enough, isn't it? The important calls here are:
 
-- _do_post_ method. We need _POST_ handler here.
+- `do_post` method. We need _POST_ handler here.
 - Check if it is multipart
 
    ```cpp
