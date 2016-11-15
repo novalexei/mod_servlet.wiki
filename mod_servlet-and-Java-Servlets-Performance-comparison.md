@@ -37,3 +37,5 @@ The results for https are very important because dynamicly generated content ver
 | 50 | 45.34 | 162.36 | 3.58 |
 
 From 337% to 580% performance improvement!
+
+Comparison on throughput or average response time has very similar results.
