@@ -1,6 +1,6 @@
 ###Redirect, Forward, Include
 
-Sometimes we cannot do all the work in the servlet, we need some help from other resources. There are 3 ways to do this:
+Sometimes we cannot do all the work in the servlet, we need some help from other resources. Here is how we do it:
 
 ####1. Redirect
 
@@ -12,15 +12,15 @@ resp.send_redirect("https://www.google.com/search?q=evil+clowns");
 
 Unfortunately, Apache server is trying to be smart about it and it generates "friendly" messages instead of sending unaltered response to the client, so this call will result a small page with the explanation and link to the redirected URL. If you know how to make _Apache2_ to stop doing this annoying thing let me know.
 
-####2. Froward
+####2. Forward
 
 Sometimes we just think that other servlet will do the requested job better, so we can forward the request to other URL interanally within the same server without even letting the client know. [http_request::forward](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html) does exactly that.
 
 ####3. Include
 
-We also can create the response by including other resources on the same servler. Those "other resources" can be both static and dynamic (other servlets). Call to [http_request::include](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html) does this.
+We also can also can make the response combining multiple resources of our web application. Those "other resources" can be both static and dynamic (other servlets). Call to [http_request::include](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html) does this.
 
-Now, short demonstration. Let's write a servlet, which first forwards to itself on different URL and when processing forwarder request includes a static file.
+Now, short demonstration. Let's write a servlet, which first forwards to itself on different URL and while processing forwarded request, includes a static file.
 
 First create _include.html_ file with this content:
 
@@ -28,7 +28,7 @@ First create _include.html_ file with this content:
 <p>Included file. Ta-daaaa!</p>
 ```
 
-Or some other useful information. Copy this file to the root of your web application directory (so far it was `tutorial` in webapp root). To the servlet now:
+or some other useful information. Copy this file to the root of your web application directory (so far it was `tutorial` in webapp root). To the servlet now:
 
 ```cpp
 class forward_servlet : public http_servlet
