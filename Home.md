@@ -1,9 +1,29 @@
-Welcome to the __mod_servlet__ wiki!
+###C++ Servlet API and container
 
-[Deployment descriptor (_web.xml_) reference.](web.xml-reference)
+This is where meet simplicity of Servlet API, power of C++ and performance of Apache2 httpd server!
 
-[__mod_servlet__ API reference](https://novalexei.github.io/mod_servlet/html/index.html)
+This is my attempt to implement C++ API for server side web development based on Java Servlet API as an Apache module.
 
-[Build Instructions](Build-Instructions)
+The features of Java Servlet API implemented in __mod_servlet__
 
-[__mod_servlet__ Programming Guide](mod_servlet-programming-guide)
+- Servlets;
+- Filters;
+- Sessions;
+- Cookies;
+- Redirects
+- Server side forwards and includes;
+- SSL related information;
+- Request streams, including multipart uploads;
+- Serving static content from web application;
+
+Want to see how simple servlet looks like? Check it [here](First-mod_servlet-application). Interested?
+
+You'll need to [build and install it](Build-Instructions) first.
+
+And here are usefull links:
+
+- [Programming Guide](mod_servlet-programming-guide)
+- [Apache2 configuration](Apache2-server-configuration)
+- [__mod_servlet__ API reference](https://novalexei.github.io/mod_servlet/html/index.html)
+- [Deployment descriptor (_web.xml_) reference](web.xml-reference)
+- [Build Instructions](Build-Instructions)
