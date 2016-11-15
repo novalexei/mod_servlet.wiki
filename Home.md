@@ -29,4 +29,3 @@ And here are usefull links:
 - [Deployment descriptor (_web.xml_) reference](web.xml-reference)
 - [Build Instructions](Build-Instructions)
 - [Quick performance comparison of __mod_servlet__ and Java Servlets](mod_servlet-and-Java-Servlets-Performance-comparison)
-- [Web application configuration reference](web.xml-reference)
