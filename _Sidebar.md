@@ -4,3 +4,4 @@
 [API reference](https://novalexei.github.io/mod_servlet/html/index.html)  
 [web.xml reference](web.xml-reference)  
 [Apache configuration](Apache2-server-configuration)  
+[Benchmark](mod_servlet-and-Java-Servlets-Performance-comparison)
