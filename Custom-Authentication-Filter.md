@@ -2,7 +2,7 @@
 
 No matter how many authentication methods are provided by the server it's never enough. We all want our own authentication procedure which obviously not compatible with all the existing methods. So let's get down to writing custom authentication filter.
 
-Here is what we need from our it:
+Here is what we need from it:
 
 - On unauthenticated request it will redirect the request to login form.
 - Before redirecting it saves current URL in order to redirect to it after the user was successfully validated (just a good manners)
@@ -10,7 +10,7 @@ Here is what we need from our it:
 - If the validation succeeded, redirect to initial saved URL
 - On authenticated request, let it through.
 
-Doesn't seam very simple, but we are done with simple stuff.
+Doesn't seem very simple, but we are prepared for challenges by now.
 
 ```cpp
 class auth_filter : public servlet::http_filter
@@ -58,11 +58,11 @@ void auth_filter::do_filter(http_request& req,
         auto redirectURL = session.get<std::string>("login:redirect");
         if (redirectURL)
         {
-            // Cache the URL and remove it from session.
+            // Save the URL and remove it from session.
             // We don't need it any more.
             std::string url{*redirectURL};
             session.erase("login:redirect");
-            // Yes we have - redirect
+            // redirect
             req.forward(url);
             return;
         }
@@ -87,7 +87,7 @@ void auth_filter::do_filter(http_request& req,
 }
 ```
 
-It is a bit long, but with our initial requirement it is quite a lot going on here. Though we don't have `generate_login_form` and `validate_login` methods. `generate_login_form` is simple:
+It is a bit long, but with it is quite a lot going on here. We also need to implement `generate_login_form` and `validate_login` methods. `generate_login_form` is simple:
 
 ```cpp
 void auth_filter::generate_login_form(std::ostream& out)
@@ -110,7 +110,7 @@ void auth_filter::generate_login_form(std::ostream& out)
 }
 ```
 
-And `validate_login` might be as fancy as you with, but for demonstration sake let's just validate, that it has passwor _"secure"_ like this:
+And `validate_login` might be as fancy as you wish, but for demonstration sake let's just let anyone with password _"secret"_ in:
 
 ```cpp
 bool auth_filter::validate_login(const optional_ref<const std::string> user,
@@ -122,7 +122,7 @@ bool auth_filter::validate_login(const optional_ref<const std::string> user,
 
 We are ready to build and run this filter now. First undo all the basic authentication configuration you did in [previous section](Authentication-guide).
 
-Deploy the filter, configure in _web.xml_ deployment descriptor `check_principal_servlet` from [previous section](Authentication-guide) and auth_filter for [url-pattern](url-pattern-tag-reference) `/*` to cover everything.
+Deploy the filter, configure in _web.xml_ deployment descriptor `check_principal_servlet` from [previous section](Authentication-guide) and auth_filter for [url-pattern](url-pattern-tag-reference) `/*` to cover all URLs.
 
 Restart the server and check how authentication filter works.
 
