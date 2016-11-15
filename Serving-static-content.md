@@ -1,6 +1,6 @@
 ###Serving static content
 
-It is seldom when the web site is 100% dynamic. Usually there is a static content also. Even if you don't have _http_ files, still there are javascript, Style Sheets, images etc. Fortunately it easy to serve this type of content together with servlets.
+It is seldom when the web site is 100% dynamic. Usually there is a static content also. There are plenty  of _http_ files, javascript, Style Sheets, images and other content which is easier to store on disc instead of generating them on the fly. Fortunately it easy to serve this type of content together with servlets.
 
 There are two ways to do this:
 
