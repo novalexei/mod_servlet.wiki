@@ -17,3 +17,4 @@ After we have [built mod_servlet](Build-Instructions) and [configured Apache ser
 - [Exchanging JSON with client](Exchanging-JSON-with-client)
 - [Logging in a web application](Logging-in-a-web-application)
 - [Servlet Life Cycle](Servlet-Life-Cycle)
+- [General advice](General-advice)
