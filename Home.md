@@ -15,8 +15,9 @@ The features of Java Servlet API implemented in __mod_servlet__
 - SSL related information;
 - Request streams, including multipart uploads;
 - Serving static content from web application;
+- and probably a lot of other stuff I cannot remember now.
 
-Want to see how simple servlet looks like? Check it [here](First-mod_servlet-application). Interested?
+Want to see how simple servlet looks like? Check it [here](First-mod_servlet-application). You also get with it [exceptional performance](mod_servlet-and-Java-Servlets-Performance-comparison). Interested?
 
 You'll need to [build and install it](Build-Instructions) first.
 
@@ -27,3 +28,4 @@ And here are usefull links:
 - [__mod_servlet__ API reference](https://novalexei.github.io/mod_servlet/html/index.html)
 - [Deployment descriptor (_web.xml_) reference](web.xml-reference)
 - [Build Instructions](Build-Instructions)
+- [Quick performance comparison of __mod_servlet__ and Java Servlets](mod_servlet-and-Java-Servlets-Performance-comparison)
