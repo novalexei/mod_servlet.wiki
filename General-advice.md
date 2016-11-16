@@ -4,11 +4,19 @@ Let me give you some advice which might save you some time, and maybe even will 
 
 1. Avoid name clashes. When you have multiple web application make sure they don't have classes or factory methods with the same name. __mod_servlet__ loads symbols from shared libraries into the common space. With classes it is easy to avoid with _namespaces_, but factory methods are declared as `extern "C"` hence they don't have any namespace. Be careful.
 
-2. Use [logging](Logging-in-a-web-application) always. It is easy to use and log files are invaluable source of information when the application misfunctions.
+2. Complex web applications will require various dependencies. There are two ways to hadle dependencies so that they could be found in run time:
 
-3. Use SSL with dynamic content. _Apache2 httpd_ server supports SSL with [mod_ssl](https://httpd.apache.org/docs/2.4/mod/mod_ssl.html). It [performs very well](mod_servlet-and-Java-Servlets-Performance-comparison). No dynamic application which requires any king of authentication should be deployed without SSL. Also your servlets and filters have access to a lot of [SSL related information](https://novalexei.github.io/mod_servlet/html/classservlet_1_1SSL__information.html).
+ 1. One way would be to use an environment variable (like `LD_LIBRARY_PATH` on UNIX systems) or to copy the dependency library in a library directory where it can be found by the running application (like `lib` under _Apache2 httpd_ server root);
 
-4. A lot of methods in [mod_servlet API](https://novalexei.github.io/mod_servlet/html/index.html) return proposed for C++17 `string_view`. It is important to remember that these are just views to strings with a lifetime of a request. So if you want to cache them - copy to `std::string` or other appropriate container first.
+ 2. You also can compile  your web application with `'-Wl,-rpath=$ORIGIN'` flag as I recommended in the [beginning of the tutorial](First-mod_servlet-application) and to put dependency libraries to the `lib` of your web application directory.
+
+  The second way seems to be cleaner, because it will contain the whole application including dependencies inside of deployed webapp directory. But sometimes it makes sence to keep some commonly used libraries (like XML or JSON parsers, database libraries, etc) in the place accessible from all webapps.
+
+3. Use [logging](Logging-in-a-web-application) always. It is easy to use and log files are invaluable source of information when the application misfunctions.
+
+4. Use SSL with dynamic content. _Apache2 httpd_ server supports SSL with [mod_ssl](https://httpd.apache.org/docs/2.4/mod/mod_ssl.html). It [performs very well](mod_servlet-and-Java-Servlets-Performance-comparison). No dynamic application which requires any king of authentication should be deployed without SSL. Also your servlets and filters have access to a lot of [SSL related information](https://novalexei.github.io/mod_servlet/html/classservlet_1_1SSL__information.html).
+
+5. A lot of methods in [mod_servlet API](https://novalexei.github.io/mod_servlet/html/index.html) return proposed for C++17 `string_view`. It is important to remember that these are just views to strings with a lifetime of a request. So if you want to cache them - copy to `std::string` or other appropriate container first.
 
 Looks like this is it. Want to try servlets for your own web application? Good luch, but don't forget to share with me your experience with __mod_servlet__.
 
