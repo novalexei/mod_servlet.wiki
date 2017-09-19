@@ -1,4 +1,4 @@
-###Authentication guide
+### Authentication guide
 
 Authentication is what nearly every web application requires. Java Servlet containers provide several types of authentication. __mod_servlet__ by itself doesn't implement any authentication methods. But _Apache2_ server does and __mod_servlet__ seamlessly picks up this information. _Apache2_ has a number of modules to handle authentication: [mod_auth_basic](https://httpd.apache.org/docs/2.4/mod/mod_auth_basic.html), [mod_auth_digest](https://httpd.apache.org/docs/2.4/mod/mod_auth_digest.html), [mod_auth_form](https://httpd.apache.org/docs/2.4/mod/mod_auth_form.html) and bunch of others, including database ones.
 
