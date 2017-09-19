@@ -1,4 +1,4 @@
-###HTTP status codes and error handling
+### HTTP status codes and error handling
 
 Sun is not always shining and sometimes we encounter an error. In this case we can return some HTTP status code which will tell the client what's wrong. For the list and description of HTTP status codes you can refer to [Section 10 of RFC2616](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html). HTTP status codes are also listed in fields of [http_response](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__response.html) class.
 
