@@ -1,6 +1,6 @@
-###First mod_servlet application
+### First mod_servlet application
 
-####Write
+#### Write
 
 Our first application will be very simple, helloworld'ish type.
 
@@ -73,7 +73,7 @@ SERVLET_EXPORT(tutorial1Servlet, tutorial_1_servlet)
 
 This directive will export `tutorial_1_servlet` so that it becomes visible by __mod_servlet__ container. I has two parameters: factory method name - name by which this servlet will be referred from __mod_servlet__, and the servlet class name which will be produced by the factory method. For more information on servlet export see [http_servlet class reference](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__servlet.html)
 
-####Build
+#### Build
 
 We have the program, time to build it.
 
@@ -86,7 +86,7 @@ Couple of things to pay attention here:
 - _"-I /home/me/mod_servlet/include"_ - include directory with __mod_servlet__ headers.
 - _'-Wl,-rpath=$ORIGIN'_ - this is optional, but highly recommended linker flag. It defines run-time search path for the library. It is necessary if the application library has dependencies in the same deployment directory.
 
-####Deploy
+#### Deploy
 
 Go to _webapp_ directory (what it is [described in configuration reference](Apache2-server-configuration)) and create there new directory _tutorial_ (this will be our web application), in that directory create _WEB-INF_ directory and under that create _lib_ directory. Copy _libtutorial_1.so_ you've just built to `tutorial/WEB-INF/lib`. After that the directory structure of the web application will look like this:
 
@@ -97,7 +97,7 @@ tutorial
         └── libtutorial_1.so
 ```
 
-####Configure
+#### Configure
 
 Now we need to configure this web application to let __mod_servlet__ know which requests to direct to our servlet. This is done in [_web.xml_](web.xml-reference). In our case it will be simple descriptor:
 
@@ -131,7 +131,7 @@ tutorial
     └── web.xml
 ```
 
-####Run
+#### Run
 
 We are ready to start the server. Go push the button:
 
