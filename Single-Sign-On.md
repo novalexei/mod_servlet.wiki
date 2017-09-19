@@ -1,4 +1,4 @@
-###Single Sign-On
+### Single Sign-On
 
 So what is this Single Sign-On everyone is bragging about? Well naturally this is such authentication service that lets a user to login only once to access multiple applications. Sometimes it can be useful feature. So, how do we get it in __mod_servlet__?
 
