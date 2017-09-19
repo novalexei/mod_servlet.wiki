@@ -1,4 +1,4 @@
-###Using Session
+### Using Session
 
 Sometimes we need to store information between the user requests, in other words to maintain the session. But _HTTP_ is stateless protocol and cannot do that. In order to work it around we need to use HTTP Cookies.
 
