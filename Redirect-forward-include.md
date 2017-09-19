@@ -1,8 +1,8 @@
-###Redirect, Forward, Include
+### Redirect, Forward, Include
 
 Sometimes we cannot do all the work in the servlet, we need some help from other resources. Here is how we do it:
 
-####1. Redirect
+#### 1. Redirect
 
 If we want to completely redirect the request to other URL, we can just call [http_response::send_redirect](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__response.html)
 
@@ -12,11 +12,11 @@ resp.send_redirect("https://www.google.com/search?q=evil+clowns");
 
 Unfortunately, Apache server is trying to be smart about it and it generates "friendly" messages instead of sending unaltered response to the client, so this call will result a small page with the explanation and link to the redirected URL. If you know how to make _Apache2_ to stop doing this annoying thing let me know.
 
-####2. Forward
+#### 2. Forward
 
 Sometimes we just think that other servlet will do the requested job better, so we can forward the request to other URL interanally within the same server without even letting the client know. [http_request::forward](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html) does exactly that.
 
-####3. Include
+#### 3. Include
 
 We also can also can make the response combining multiple resources of our web application. Those "other resources" can be both static and dynamic (other servlets). Call to [http_request::include](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html) does this.
 
