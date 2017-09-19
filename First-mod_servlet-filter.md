@@ -1,4 +1,4 @@
-###First mod_servlet filter
+### First mod_servlet filter
 
 __mod_servlet__ just as _Java Servlets_ supports filters. Filter can intercept HTTP request and manipulate the request before it is received by the servlet and the response after the servlet generated it. Filters are normally used to:
 
@@ -13,7 +13,7 @@ The filter can be assigned to a URL pattern (just like servlet) or to a certain 
 
 For detailed information about filter API see [http_filter reference](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__filter.html).
 
-####Simple response interceptor
+#### Simple response interceptor
 
 Let's try to write simple filter. The following filter will intercept the response stream, count characters in it and replace the response with its own. To intercept the response we will need to wrap it. For convenience there is a [http_response_wrapper](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__response__wrapper.html) class. It provides API to add filter to the output stream. To use it we will need to override method `out_filter *filter()`. But before let's define simple [out_filter](https://novalexei.github.io/mod_servlet/html/structservlet_1_1basic__out__filter.html):
 
