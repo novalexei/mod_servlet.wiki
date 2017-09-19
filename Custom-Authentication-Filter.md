@@ -1,4 +1,4 @@
-###Custom Authentication Filter
+### Custom Authentication Filter
 
 No matter how many authentication methods are provided by the server it's never enough. We all want our own authentication procedure which obviously not compatible with all the existing methods. So let's get down to writing custom authentication filter.
 
