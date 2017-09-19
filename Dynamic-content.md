@@ -1,4 +1,4 @@
-###Dynamic content
+### Dynamic content
 
 Now let's do something more dynamic. We will write servlet which will ask our name and address us by it. New class and export instruction:
 
