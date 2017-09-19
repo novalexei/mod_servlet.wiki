@@ -101,6 +101,6 @@ This is nearly identical to [servlet configuration](First-mod_servlet-applicatio
 
 Assuming, that you already have some servlet in your _web.xml_ file (filters cannot be invoked by themselves, they still need a servlet, even if it is a default servlet) specify URL for that servlet and see the result of the filter.
 
-We mastered filters. Let's talk about [Authentication](Authentication guide)
+We mastered filters. Let's talk about [Authentication](Authentication-guide)
 
 [To The Programming Guide](mod_servlet-programming-guide)
