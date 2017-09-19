@@ -1,4 +1,4 @@
-###Exchanging JSON with client
+### Exchanging JSON with client
 
 So far we have generated only _html_ output from our servlets and filters. But we can generate any output we want. Modern web sites more and more employ JavaScript frameworks like [AngularJS](https://angularjs.org/) or [React](http://facebook.github.io/react). These frameworks allow to build dynamic web pages, which don't need to be reloaded every time something changes. Instead JavaScript connects to the server and sends/receives the necessary data only. Usually this data is exchanged in [JSON](http://www.json.org/) format.
 
