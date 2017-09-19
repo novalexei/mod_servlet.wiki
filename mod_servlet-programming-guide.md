@@ -1,4 +1,4 @@
-##mod_servlet C++ programming Guide
+## mod_servlet C++ programming Guide
 
 After we have [built mod_servlet](Build-Instructions) and [configured Apache server to work with it](Apache2-server-configuration) we can write our first web application. In the following sections we will try to write, build, deploy and run web-based applications to showcase what can be done with the help of __mod_servlet__.
 
@@ -10,7 +10,7 @@ After we have [built mod_servlet](Build-Instructions) and [configured Apache ser
 - [Redirect, forward, include](Redirect-forward-include)
 - [HTTP status codes and error handling](HTTP-status-codes)
 - [First mod_servlet filter](First-mod_servlet-filter)
-- [Authentication](Authentication guide)
+- [Authentication](Authentication-guide)
 - [Custom Authentication Filter](Custom-Authentication-Filter)
 - [Single Sign On](Single-Sign-On)
 - [General advice](General-advice)
