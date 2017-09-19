@@ -1,4 +1,4 @@
-###Input streams and File upload
+### Input streams and File upload
 
 In [Dynamic content](Dynamic-content) section I already mentioned that _POST_ requests can send data to server directly. A servlet can have the access to this data via [http_request::get_input_stream](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html) method.
 
