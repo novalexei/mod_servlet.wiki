@@ -1,4 +1,4 @@
-###Servlet Life Cycle
+### Servlet Life Cycle
 
 Now when we saw how they work it is about time to learn about how __mod_servlet__ container controls servlet instances.
 
