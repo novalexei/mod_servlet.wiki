@@ -30,7 +30,7 @@ public:
 SERVLET_EXPORT(tutorial3Servlet, tutorial_3_servlet)
 ```
 
-As you can see we aqcuire the [http_session](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__session.html) from the request and create (or get, if it already exists) the counter.
+As you can see we acquire the [http_session](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__session.html) from the request and create (or get, if it already exists) the counter.
 
 Build, deploy, configure and run the servlet and reload the page several times. You'll see the counter growing.
 
