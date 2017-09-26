@@ -37,6 +37,7 @@ Now when we have output filter, we can define response wrapper:
 struct my_response_wrapper : public http_response_wrapper
 {
     using http_response_wrapper::http_response_wrapper;
+    ~my_response_wrapper() { delete _filter; }
     std::size_t get_count() const { return _filter ? _filter->get_count() : 0; }
 protected:
     out_filter *filter() override
