@@ -1,6 +1,6 @@
 ### Using Session
 
-Sometimes we need to store information between the user requests, in other words to maintain the session. But _HTTP_ is stateless protocol and cannot do that. In order to work it around we need to use HTTP Cookies.
+Sometimes we need to store information between the user requests. In other words to maintain the session. But _HTTP_ is stateless protocol and cannot do that. In order to work it around we need to use HTTP Cookies.
 
 __mod_servlet__ supports Cookie based [http_session](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__session.html). To illustrate how we can use it let's write a page which will count how many times user visited it. Here is the text of the program:
 
