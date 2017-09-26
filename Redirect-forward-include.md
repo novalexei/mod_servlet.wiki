@@ -18,7 +18,7 @@ Sometimes we just think that other servlet will do the requested job better, so 
 
 #### 3. Include
 
-We also can also can make the response combining multiple resources of our web application. Those "other resources" can be both static and dynamic (other servlets). Call to [http_request::include](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html) does this.
+We can also make the response combining multiple resources of our web application. Those "other resources" can be both static and dynamic (other servlets). Call to [http_request::include](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html) does this.
 
 Now, short demonstration. Let's write a servlet, which first forwards to itself on different URL and while processing forwarded request, includes a static file.
 
