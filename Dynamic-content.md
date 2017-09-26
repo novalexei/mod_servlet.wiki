@@ -58,7 +58,7 @@ to
                "<form method="POST" action=\"\">\n"
 ```
 
-Also we need to implement `do_post` method in order to hadle _POST_ requests. But we still want to handle _GET_ requests too, because initial request (before we submit the form) will come with _GET_ method. We might notice that out _GET_ and _POST_ methods should be very similar. So we can just this to our class:
+Also we need to implement `do_post` method in order to handle _POST_ requests. But we still want to handle _GET_ requests too, because initial request (before we submit the form) will come with _GET_ method. We might notice that out _GET_ and _POST_ methods should be very similar. So we can just do this in our class:
 
 ```cpp
     void do_post(http_request& req, http_response& resp) override
@@ -67,7 +67,7 @@ Also we need to implement `do_post` method in order to hadle _POST_ requests. Bu
     }
 ```
 
-And that's it! Now your servlet can hadle _POST_ requests. [http_request](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html) is smart enough to figure out if this is a _POST_ request and retrieve the parameters from the input stream instead of the URL.
+And that's it! Now your servlet can handle _POST_ requests. [http_request](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__request.html) is smart enough to figure out if this is a _POST_ request and retrieve the parameters from the input stream instead of the URL.
 
 In the [next section](Using-Session) we will find out what we can do with [http_session](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__session.html)
 
