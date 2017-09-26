@@ -71,7 +71,7 @@ In the end of the file there is another vital part of the program:
 SERVLET_EXPORT(tutorial1Servlet, tutorial_1_servlet)
 ```
 
-This directive will export `tutorial_1_servlet` so that it becomes visible by __mod_servlet__ container. I has two parameters: factory method name - name by which this servlet will be referred from __mod_servlet__, and the servlet class name which will be produced by the factory method. For more information on servlet export see [http_servlet class reference](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__servlet.html)
+This directive will export `tutorial_1_servlet` so that it becomes visible by __mod_servlet__ container. It has two parameters: factory method name - name by which this servlet will be referred from __mod_servlet__, and the servlet class name which will be produced by the factory method. For more information on servlet export see [http_servlet class reference](https://novalexei.github.io/mod_servlet/html/classservlet_1_1http__servlet.html)
 
 #### Build
 
