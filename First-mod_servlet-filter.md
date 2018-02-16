@@ -5,7 +5,7 @@ __mod_servlet__ just as _Java Servlets_ supports filters. Filter can intercept H
 - Compress/decompress;
 - Encrypt/decript;
 - Authenticate;
-- Transform XML or JASON;
+- Transform XML or JSON;
 - Transform images;
 - And whatever other twisted ideas you have.
 
